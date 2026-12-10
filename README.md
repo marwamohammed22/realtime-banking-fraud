@@ -5,8 +5,11 @@ An end-to-end streaming pipeline that simulates bank transactions, detects suspi
 >  All data is simulated. This is a learning project, not a production system.
 
 ## Architecture
+<img width="2000" height="760" alt="architecture" src="https://github.com/user-attachments/assets/6096c3e4-d0ee-47e7-bd67-7d828ea4411c" />
 
 Python Producer → Apache Kafka (Aiven) → PySpark Structured Streaming → PostgreSQL (Neon) → Looker Studio
+![Uploading architecture.png…]()
+
 
 ## Tech Stack
 - **Python**: transaction simulator
@@ -25,7 +28,7 @@ A transaction is flagged if:
 Each flagged transaction gets a `fraud_reason`.
 
 ## Dashboard
-<img width="756" height="641" alt="image" src="https://github.com/user-attachments/assets/9ceb3ef0-9177-413c-b805-f78efaafb1f4" />
+<img width="1058" height="883" alt="image" src="https://github.com/user-attachments/assets/b6a1f75d-d259-4768-b413-df684b5299e7" />
 
 
 Live dashboard: [LOOKER_STUDIO_LINK](https://datastudio.google.com/s/muzIGfQMCUU)]
